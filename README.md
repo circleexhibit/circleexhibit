@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋, I'm Circle Exhibit
 
-<!--
-**circleexhibit/circleexhibit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professional Exhibit Fabrication Specialists based in Las Vegas. We bridge the gap between creative 3D design and large-scale structural reality.
 
-Here are some ideas to get you started:
+### 🏗️ Our Core Services
+- **[Las Vegas Trade Show Booth Builder](https://www.circleexhibit.com/las-vegas-trade-show-booth-builder)**: Custom-built exhibition stands for CES, SEMA, NAB, and more.
+- **3D Visualization**: Turning complex concepts into structural blueprints.
+- **Technical Fabrication**: High-precision construction at our **4915 Steptoe St #300, Las Vegas** facility.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛡️ Quality Standards
+We implement a rigorous **[Pre-build Checks](https://www.circleexhibit.com/las-vegas/booth-fabrication-prebuild-checks)** protocol to ensure every component fits perfectly before arriving at the convention center.
+
+### 🔗 Connect With Us
+- **Official Website**: [circleexhibit.com](https://www.circleexhibit.com/)
+- **Portfolio**: [Behance](https://www.behance.net/circleexhibit)
+- **Professional Bio**: [About.me](https://about.me/circleexhibit)
+
+---
+*Located at 4915 Steptoe St #300, Las Vegas, NV 89121. Delivering precision for every Las Vegas exhibition.*
